@@ -1,4 +1,3 @@
-Autenticação WWW-Authentication - OAuth2.0
 http://qnimate.com/understanding-http-authentication-in-depth/
 https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4.2
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate
@@ -14,6 +13,9 @@ https://medium.com/@darutk/oauth-2-0-and-openid-connect-implementation-in-c-auth
 https://medium.com/@darutk/new-architecture-of-oauth-2-0-and-openid-connect-implementation-18f408f9338d (Authlete)
 https://stackoverflow.com/questions/34377012/how-to-verify-which-resources-each-user-can-access-with-oauth-and-openid-connect/34378565#34378565 (Authlete)
 https://stackoverflow.com/users/1174054/takahiko-kawasaki (Authlete)
+https://stackoverflow.com/questions/33702826/oauth-authorization-vs-authentication/33704657#33704657
 https://gist.github.com/teocomi/fec12ab8ccb944d8a785 (DotNetOpenAuth and RestSharp)
-
 https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html
+https://medium.com/all-technology-feeds/testing-your-asp-net-core-webapi-secured-with-identityserver4-in-postman-97eee976aa16
+https://stackoverflow.com/questions/33702826/oauth-authorization-vs-authentication/33704657#33704657 (fluxo de autorização OpenID x OAuth2.0)
+https://medium.com/@darutk/the-simplest-guide-to-oauth-2-0-8c71bd9a15bb
