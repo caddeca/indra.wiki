@@ -1,0 +1,15 @@
+Autenticação WWW-Authentication - OAuth2.0
+http://qnimate.com/understanding-http-authentication-in-depth/
+https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4.2
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/WWW-Authenticate
+https://www.base64encode.org/
+https://www.peej.co.uk/articles/http-auth-with-html-forms.html
+https://docs.microsoft.com/pt-br/azure/active-directory/develop/v1-protocols-openid-connect-code
+https://stackoverflow.com/questions/42253008/http-authentication-header-for-openid-authorization-codes
+https://stackoverflow.com/questions/1087031/whats-the-difference-between-openid-and-oauth
+https://stackoverflow.com/questions/38494279/how-do-i-get-an-oauth-2-0-authentication-token-in-c-sharp
+https://olepetterdahlmann.com/2016/08/08/implement-an-oauth-2-0-authorization-server-using-owin-oauth-middleware-on-asp-net-web-api/
+https://oauth.net/code/dotnet/
+https://medium.com/@darutk/oauth-2-0-and-openid-connect-implementation-in-c-authlete-8a8f9efc9361	(AuthLete)
+https://medium.com/@darutk/new-architecture-of-oauth-2-0-and-openid-connect-implementation-18f408f9338d (AuthLete)
+https://gist.github.com/teocomi/fec12ab8ccb944d8a785 (DotNetOpenAuth and RestSharp)
