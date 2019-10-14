@@ -10,6 +10,10 @@ https://stackoverflow.com/questions/1087031/whats-the-difference-between-openid-
 https://stackoverflow.com/questions/38494279/how-do-i-get-an-oauth-2-0-authentication-token-in-c-sharp
 https://olepetterdahlmann.com/2016/08/08/implement-an-oauth-2-0-authorization-server-using-owin-oauth-middleware-on-asp-net-web-api/
 https://oauth.net/code/dotnet/
-https://medium.com/@darutk/oauth-2-0-and-openid-connect-implementation-in-c-authlete-8a8f9efc9361	(AuthLete)
-https://medium.com/@darutk/new-architecture-of-oauth-2-0-and-openid-connect-implementation-18f408f9338d (AuthLete)
+https://medium.com/@darutk/oauth-2-0-and-openid-connect-implementation-in-c-authlete-8a8f9efc9361	(Authlete)
+https://medium.com/@darutk/new-architecture-of-oauth-2-0-and-openid-connect-implementation-18f408f9338d (Authlete)
+https://stackoverflow.com/questions/34377012/how-to-verify-which-resources-each-user-can-access-with-oauth-and-openid-connect/34378565#34378565 (Authlete)
+https://stackoverflow.com/users/1174054/takahiko-kawasaki (Authlete)
 https://gist.github.com/teocomi/fec12ab8ccb944d8a785 (DotNetOpenAuth and RestSharp)
+
+https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html
