@@ -19,3 +19,8 @@ https://openid.net/specs/oauth-v2-form-post-response-mode-1_0.html
 https://medium.com/all-technology-feeds/testing-your-asp-net-core-webapi-secured-with-identityserver4-in-postman-97eee976aa16
 https://stackoverflow.com/questions/33702826/oauth-authorization-vs-authentication/33704657#33704657 (fluxo de autorização OpenID x OAuth2.0)
 https://medium.com/@darutk/the-simplest-guide-to-oauth-2-0-8c71bd9a15bb
+
+
+https://fs.bcnet.bcb.gov.br/adfs/oauth2/authorize/?response_type=code&client_id=c5feefba-97f5-4da5-b202-d41ce9999b8e&state=cfmr69ogufcr53s58isn20rqmi_1570201584163&nonce=45k6hmbhb8dttj3jd7cneri4cc&scope=openid+profile&resource=urn%3Abcb%3Aresource%3Aweb-api-prod&redirect_uri=https%3A%2F%2Fscr.bcb.gov.br%2Foidcclient%2Fsignin-cb
+
+https://scr.bcb.gov.br/scr/
